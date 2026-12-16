@@ -1,9 +1,15 @@
+/*
+ * Expanding Cards — estilos
+ * Galeria de cards que se expandem ao clicar, com transição suave feita em CSS Flexbox.
+ */
+
 @import url('https://fonts.googleapis.com/css?family=Muli&display=swap');
 
 * {
   box-sizing: border-box;
 }
 
+/* Página centralizada na tela inteira */
 body {
   font-family: 'Muli', sans-serif;
   display: flex;
@@ -19,6 +25,7 @@ body {
   width: 90vw;
 }
 
+/* Cada card: imagem de fundo cobrindo tudo; começa estreito (flex 0.5) */
 .panel {
   background-size: cover;
   background-position: center;
@@ -42,6 +49,7 @@ body {
   opacity: 0;
 }
 
+/* Card aberto: ocupa bem mais espaço que os outros */
 .panel.active {
   flex: 5;
 }
@@ -51,6 +59,7 @@ body {
   transition: opacity 0.3s ease-in 0.4s;
 }
 
+/* Celular: esconde os dois últimos cards para caber na tela */
 @media (max-width: 480px) {
   .container {
     width: 100vw;
